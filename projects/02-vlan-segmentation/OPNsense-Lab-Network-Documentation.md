@@ -2179,7 +2179,7 @@ dmesg | grep -i network
 
 | Device/Interface | IP Address | Subnet | VLAN | Purpose |
 |------------------|------------|--------|------|---------|
-| Route10 WAN | 96.61.132.136 | /24 | - | ISP connection |
+| Route10 WAN | [ROUTE10-WAN-IP] | /24 | - | ISP connection |
 | Route10 VLAN 10 | 192.168.10.1 | /24 | 10 | Internal routing |
 | Route10 VLAN 20 | 192.168.20.1 | /24 | 20 | Production network |
 | OPNsense WAN | 192.168.10.32 | /24 | 10 | Internet gateway |
